@@ -42,8 +42,6 @@ O **Bookenstein** é um projeto de Trabalho de Conclusão de Curso voltado à or
 | [bookenstein-frontend](https://github.com/Bookenstein-TCC/bookenstein-frontend) | Interface Angular e configurações de execução e publicação |
 | [bookenstein-backend](https://github.com/Bookenstein-TCC/bookenstein-backend) | API REST, autenticação e integração com MongoDB |
 
-Os repositórios de código estão privados. O acesso aos links acima depende de permissão na organização.
-
 ## Experimente
 
 Acesse **[bookenstein-leticia-176.fly.dev](https://bookenstein-leticia-176.fly.dev/)** e crie uma conta para começar sua biblioteca.
